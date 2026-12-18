@@ -74,7 +74,6 @@ These filters allow users to explore different segments of the sales data.
 - Presenting business insights through data visualization.
 
 ## Author
-**Your Name**
 Shreyash Raut
 Aspiring Data Analyst
 
