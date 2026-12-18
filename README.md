@@ -6,7 +6,7 @@ This project focuses on analyzing Swiggy sales data using Microsoft Excel. An in
 The dashboard helps users explore sales data through interactive filters and visualizations.
 
 ## Dashboard Preview
-![Swiggy Sales Dashboard](images/dashboard_preview.png)
+![Swiggy Sales Dashboard](dashboard_preview.png)
 
 ## Key Performance Indicators (KPIs)
 The dashboard includes the following KPIs:
